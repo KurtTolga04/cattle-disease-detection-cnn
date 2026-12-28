@@ -48,7 +48,7 @@ Our models were evaluated using **Accuracy** and **Macro Recall** (critical due 
 
 To clone the repository and install dependencies:
 ```bash
-git clone https://github.com/your-username/cattle-disease-detection.git
+git clone https://github.com/KurtTolga04/cattle-disease-detection.git
 cd cattle-disease-detection
 pip install -r requirements.txt
 ```
